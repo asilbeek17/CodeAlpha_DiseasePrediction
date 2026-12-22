@@ -1,0 +1,627 @@
+{
+  "breast": {
+    "patients": 569,
+    "positive_rate": 0.37258347978910367,
+    "chosen": "logreg",
+    "models": {
+      "baseline": {
+        "scores": {
+          "auc": 0.937637425543788,
+          "brier": 0.09021094552991535,
+          "sensitivity": 0.7817552602436324,
+          "specificity": 0.9398082942097027,
+          "precision": 0.8917468075137951,
+          "accuracy": 0.8809618071727993
+        },
+        "auc_se": 0.010460058122343496
+      },
+      "logreg": {
+        "scores": {
+          "auc": 0.9947690611801734,
+          "brier": 0.02249809368196025,
+          "sensitivity": 0.9480620155038759,
+          "specificity": 0.9901701877934272,
+          "precision": 0.9834886962630864,
+          "accuracy": 0.9745264710448689,
+          "screening_sensitivity": 0.9634551495016611,
+          "screening_specificity": 0.971244131455399,
+          "screening_precision": 0.954633931766983,
+          "screening_accuracy": 0.9683900015525537
+        },
+        "auc_se": 0.003252941518954755
+      },
+      "svm": {
+        "scores": {
+          "auc": 0.9948992079089525,
+          "brier": 0.019394147248898656,
+          "sensitivity": 0.9574750830564783,
+          "specificity": 0.9866979655712049,
+          "precision": 0.9775261097879542,
+          "accuracy": 0.975846141903431,
+          "screening_sensitivity": 0.9669712070874859,
+          "screening_specificity": 0.9776310641627542,
+          "screening_precision": 0.9635573893185055,
+          "screening_accuracy": 0.9736531594472908
+        },
+        "auc_se": 0.003457530503056726
+      },
+      "forest": {
+        "scores": {
+          "auc": 0.9907345992405769,
+          "brier": 0.032016676899673815,
+          "sensitivity": 0.9327242524916942,
+          "specificity": 0.9747750391236307,
+          "precision": 0.9580193978832664,
+          "accuracy": 0.9591484241577394,
+          "screening_sensitivity": 0.9717607973421926,
+          "screening_specificity": 0.9370011737089202,
+          "screening_precision": 0.9041361247961982,
+          "screening_accuracy": 0.9499378978419498
+        },
+        "auc_se": 0.004600120531402194
+      },
+      "xgboost": {
+        "scores": {
+          "auc": 0.9934830722058449,
+          "brier": 0.025258277938701213,
+          "sensitivity": 0.9444352159468437,
+          "specificity": 0.9775625978090767,
+          "precision": 0.9631081698689098,
+          "accuracy": 0.9653004191895669,
+          "screening_sensitivity": 0.9669988925802878,
+          "screening_specificity": 0.9545285602503911,
+          "screening_precision": 0.9291483344576706,
+          "screening_accuracy": 0.9591523055426177
+        },
+        "auc_se": 0.0031097631878615655
+      }
+    },
+    "importance": {
+      "mean radius": 0.0005285773642717782,
+      "mean texture": 0.0012797445742499993,
+      "mean perimeter": 0.00040953299469514314,
+      "mean area": 0.0005455341870343698,
+      "mean smoothness": -8.718980549965338e-05,
+      "mean compactness": -1.4349663874703162e-05,
+      "mean concavity": 0.0006838771647975806,
+      "mean concave points": 0.001096476576946618,
+      "mean symmetry": -0.00014672444659341921,
+      "mean fractal dimension": 0.000571228837278639,
+      "radius error": 0.0026654392331595367,
+      "texture error": -0.0002242351611824134,
+      "perimeter error": 0.0011652148030300736,
+      "area error": 0.0015138472956602832,
+      "smoothness error": -0.0002574794156844606,
+      "compactness error": 0.0010081223776769311,
+      "concavity error": -9.130688523908192e-05,
+      "concave points error": 7.799055313796099e-05,
+      "symmetry error": 0.0004070070725819208,
+      "fractal dimension error": 0.0008995499699315757,
+      "worst radius": 0.0015370431027162323,
+      "worst texture": 0.003543568690350564,
+      "worst perimeter": 0.0009602977468601625,
+      "worst area": 0.001233696320905645,
+      "worst smoothness": 0.0008748041652152528,
+      "worst compactness": -0.00018073124362020463,
+      "worst concavity": 0.0006637369436255969,
+      "worst concave points": 0.0010078494221140977,
+      "worst symmetry": 0.0007834387894984217,
+      "worst fractal dimension": -7.563576982999366e-05
+    }
+  },
+  "heart": {
+    "patients": 303,
+    "positive_rate": 0.45874587458745875,
+    "chosen": "logreg",
+    "models": {
+      "baseline": {
+        "scores": {
+          "auc": 0.7068570125861793,
+          "brier": 0.21909711124792125,
+          "sensitivity": 0.6207010582010583,
+          "specificity": 0.6645833333333333,
+          "precision": 0.6157753529331702,
+          "accuracy": 0.6443442622950819
+        },
+        "auc_se": 0.04529441942927462
+      },
+      "logreg": {
+        "scores": {
+          "auc": 0.9129124829645662,
+          "brier": 0.12173168852351021,
+          "sensitivity": 0.7866402116402116,
+          "specificity": 0.9056818181818181,
+          "precision": 0.8809429756899773,
+          "accuracy": 0.850860655737705,
+          "screening_sensitivity": 0.8888888888888887,
+          "screening_specificity": 0.7212594696969697,
+          "screening_precision": 0.7357658934567095,
+          "screening_accuracy": 0.7977868852459017
+        },
+        "auc_se": 0.01773916493449051
+      },
+      "svm": {
+        "scores": {
+          "auc": 0.9119471625982042,
+          "brier": 0.11834357900781978,
+          "sensitivity": 0.7813492063492063,
+          "specificity": 0.8949337121212121,
+          "precision": 0.8648774664726687,
+          "accuracy": 0.8426502732240436,
+          "screening_sensitivity": 0.8943121693121695,
+          "screening_specificity": 0.6847064393939394,
+          "screening_precision": 0.7108834265423022,
+          "screening_accuracy": 0.7805601092896175
+        },
+        "auc_se": 0.01754520005289777
+      },
+      "forest": {
+        "scores": {
+          "auc": 0.9058482268117686,
+          "brier": 0.12801770777996568,
+          "sensitivity": 0.7939153439153439,
+          "specificity": 0.8569602272727271,
+          "precision": 0.832400570281704,
+          "accuracy": 0.8277322404371585,
+          "screening_sensitivity": 0.8960317460317461,
+          "screening_specificity": 0.6696496212121212,
+          "screening_precision": 0.7011328643136374,
+          "screening_accuracy": 0.7732240437158471
+        },
+        "auc_se": 0.0180325954394331
+      },
+      "xgboost": {
+        "scores": {
+          "auc": 0.9031812419833255,
+          "brier": 0.12594574354588986,
+          "sensitivity": 0.7863756613756613,
+          "specificity": 0.8660984848484847,
+          "precision": 0.8386406820025332,
+          "accuracy": 0.8293169398907103,
+          "screening_sensitivity": 0.8906746031746031,
+          "screening_specificity": 0.6664299242424243,
+          "screening_precision": 0.6971407463539873,
+          "screening_accuracy": 0.7690437158469945
+        },
+        "auc_se": 0.01708033910093319
+      }
+    },
+    "importance": {
+      "age": -0.0015028759820426552,
+      "sex": 0.014043973965848966,
+      "cp": 0.024700965508257185,
+      "trestbps": 0.0039054733846400494,
+      "chol": 1.2263007054674713e-05,
+      "fbs": -0.0017352593394260086,
+      "restecg": 0.0011132781184864493,
+      "thalach": 0.008916032848324507,
+      "exang": 0.005236516955266944,
+      "oldpeak": 0.009644034591951253,
+      "slope": 0.007336860670193993,
+      "ca": 0.059315087882796214,
+      "thal": 0.023470305735930737
+    }
+  },
+  "other_hospitals": {
+    "all_13_features": {
+      "logreg": {
+        "hungarian": {
+          "auc": 0.8952729827378563,
+          "auc_95": [
+            0.8551126712777068,
+            0.931000908580296
+          ],
+          "actual_rate": 0.36054421768707484,
+          "predicted_rate": 0.29861284159303,
+          "sensitivity": 0.6037735849056604,
+          "specificity": 0.9521276595744681,
+          "precision": 0.8767123287671232,
+          "accuracy": 0.826530612244898
+        },
+        "switzerland": {
+          "auc": 0.7478260869565216,
+          "auc_95": [
+            0.5413591004583652,
+            0.916692477876106
+          ],
+          "actual_rate": 0.9349593495934959,
+          "predicted_rate": 0.5216864201149333,
+          "sensitivity": 0.5478260869565217,
+          "specificity": 0.875,
+          "precision": 0.984375,
+          "accuracy": 0.5691056910569106
+        },
+        "va": {
+          "auc": 0.7098302408211608,
+          "auc_95": [
+            0.6273988928283815,
+            0.7922105317628579
+          ],
+          "actual_rate": 0.745,
+          "predicted_rate": 0.43982823067100874,
+          "sensitivity": 0.4966442953020134,
+          "specificity": 0.803921568627451,
+          "precision": 0.8809523809523809,
+          "accuracy": 0.575
+        }
+      },
+      "svm": {
+        "hungarian": {
+          "auc": 0.8906563629064631,
+          "auc_95": [
+            0.8488477442177047,
+            0.9275368534017632
+          ],
+          "actual_rate": 0.36054421768707484,
+          "predicted_rate": 0.2990696499642874,
+          "sensitivity": 0.6226415094339622,
+          "specificity": 0.9468085106382979,
+          "precision": 0.868421052631579,
+          "accuracy": 0.8299319727891157
+        },
+        "switzerland": {
+          "auc": 0.7380434782608696,
+          "auc_95": [
+            0.5239001927607625,
+            0.9236634308895971
+          ],
+          "actual_rate": 0.9349593495934959,
+          "predicted_rate": 0.5666090561710222,
+          "sensitivity": 0.6173913043478261,
+          "specificity": 0.625,
+          "precision": 0.9594594594594594,
+          "accuracy": 0.6178861788617886
+        },
+        "va": {
+          "auc": 0.7086458744571655,
+          "auc_95": [
+            0.626112703045316,
+            0.7877382339034905
+          ],
+          "actual_rate": 0.745,
+          "predicted_rate": 0.47865705980190876,
+          "sensitivity": 0.5503355704697986,
+          "specificity": 0.7647058823529411,
+          "precision": 0.8723404255319149,
+          "accuracy": 0.605
+        }
+      },
+      "forest": {
+        "hungarian": {
+          "auc": 0.8929646728221597,
+          "auc_95": [
+            0.8516938036415282,
+            0.9309575450100306
+          ],
+          "actual_rate": 0.36054421768707484,
+          "predicted_rate": 0.27987008821570003,
+          "sensitivity": 0.5283018867924528,
+          "specificity": 0.9574468085106383,
+          "precision": 0.875,
+          "accuracy": 0.8027210884353742
+        },
+        "switzerland": {
+          "auc": 0.7619565217391304,
+          "auc_95": [
+            0.5697675120772947,
+            0.9441015792777611
+          ],
+          "actual_rate": 0.9349593495934959,
+          "predicted_rate": 0.49304172125513024,
+          "sensitivity": 0.4782608695652174,
+          "specificity": 0.75,
+          "precision": 0.9649122807017544,
+          "accuracy": 0.4959349593495935
+        },
+        "va": {
+          "auc": 0.7349651269903934,
+          "auc_95": [
+            0.651306443429731,
+            0.8149316305138408
+          ],
+          "actual_rate": 0.745,
+          "predicted_rate": 0.4190803869977775,
+          "sensitivity": 0.47651006711409394,
+          "specificity": 0.8431372549019608,
+          "precision": 0.8987341772151899,
+          "accuracy": 0.57
+        }
+      },
+      "xgboost": {
+        "hungarian": {
+          "auc": 0.9007175832998795,
+          "auc_95": [
+            0.863336282641513,
+            0.9356973624572309
+          ],
+          "actual_rate": 0.36054421768707484,
+          "predicted_rate": 0.26831504702568054,
+          "sensitivity": 0.5849056603773585,
+          "specificity": 0.9468085106382979,
+          "precision": 0.8611111111111112,
+          "accuracy": 0.8163265306122449
+        },
+        "switzerland": {
+          "auc": 0.7885869565217392,
+          "auc_95": [
+            0.6218487394957983,
+            0.9408905228758169
+          ],
+          "actual_rate": 0.9349593495934959,
+          "predicted_rate": 0.5105671286582947,
+          "sensitivity": 0.5652173913043478,
+          "specificity": 0.875,
+          "precision": 0.9848484848484849,
+          "accuracy": 0.5853658536585366
+        },
+        "va": {
+          "auc": 0.7301618634030793,
+          "auc_95": [
+            0.646927392747104,
+            0.8089357053291537
+          ],
+          "actual_rate": 0.745,
+          "predicted_rate": 0.4186460077762604,
+          "sensitivity": 0.4697986577181208,
+          "specificity": 0.8235294117647058,
+          "precision": 0.8860759493670886,
+          "accuracy": 0.56
+        }
+      }
+    },
+    "10_basic_features": {
+      "logreg": {
+        "hungarian": {
+          "auc": 0.8805700521878763,
+          "auc_95": [
+            0.8364030777735368,
+            0.9178890219228861
+          ],
+          "actual_rate": 0.36054421768707484,
+          "predicted_rate": 0.4208545363167989,
+          "sensitivity": 0.7735849056603774,
+          "specificity": 0.8563829787234043,
+          "precision": 0.7522935779816514,
+          "accuracy": 0.826530612244898
+        },
+        "switzerland": {
+          "auc": 0.7554347826086956,
+          "auc_95": [
+            0.5968169800235018,
+            0.9014778325123153
+          ],
+          "actual_rate": 0.9349593495934959,
+          "predicted_rate": 0.6770480369976821,
+          "sensitivity": 0.7565217391304347,
+          "specificity": 0.5,
+          "precision": 0.9560439560439561,
+          "accuracy": 0.7398373983739838
+        },
+        "va": {
+          "auc": 0.7404921700223714,
+          "auc_95": [
+            0.6581670499989136,
+            0.8178161979315377
+          ],
+          "actual_rate": 0.745,
+          "predicted_rate": 0.6895885453648245,
+          "sensitivity": 0.8523489932885906,
+          "specificity": 0.45098039215686275,
+          "precision": 0.8193548387096774,
+          "accuracy": 0.75
+        }
+      },
+      "svm": {
+        "hungarian": {
+          "auc": 0.8808711360899238,
+          "auc_95": [
+            0.8376923557764233,
+            0.9179701125705968
+          ],
+          "actual_rate": 0.36054421768707484,
+          "predicted_rate": 0.41117397052373134,
+          "sensitivity": 0.7452830188679245,
+          "specificity": 0.8723404255319149,
+          "precision": 0.7669902912621359,
+          "accuracy": 0.826530612244898
+        },
+        "switzerland": {
+          "auc": 0.7782608695652175,
+          "auc_95": [
+            0.615912466957821,
+            0.9222270114942528
+          ],
+          "actual_rate": 0.9349593495934959,
+          "predicted_rate": 0.6560900002986647,
+          "sensitivity": 0.7304347826086957,
+          "specificity": 0.625,
+          "precision": 0.9655172413793104,
+          "accuracy": 0.7235772357723578
+        },
+        "va": {
+          "auc": 0.7510198710356626,
+          "auc_95": [
+            0.6704663826677757,
+            0.8277142010272357
+          ],
+          "actual_rate": 0.745,
+          "predicted_rate": 0.6562628931735808,
+          "sensitivity": 0.8389261744966443,
+          "specificity": 0.5098039215686274,
+          "precision": 0.8333333333333334,
+          "accuracy": 0.755
+        }
+      },
+      "forest": {
+        "hungarian": {
+          "auc": 0.8839823364110799,
+          "auc_95": [
+            0.8411974574133626,
+            0.9205551261626572
+          ],
+          "actual_rate": 0.36054421768707484,
+          "predicted_rate": 0.4232532947911099,
+          "sensitivity": 0.7452830188679245,
+          "specificity": 0.8723404255319149,
+          "precision": 0.7669902912621359,
+          "accuracy": 0.826530612244898
+        },
+        "switzerland": {
+          "auc": 0.7695652173913043,
+          "auc_95": [
+            0.5527019140989728,
+            0.962986111111111
+          ],
+          "actual_rate": 0.9349593495934959,
+          "predicted_rate": 0.6343160588371014,
+          "sensitivity": 0.7043478260869566,
+          "specificity": 0.625,
+          "precision": 0.9642857142857143,
+          "accuracy": 0.6991869918699187
+        },
+        "va": {
+          "auc": 0.7462824055796816,
+          "auc_95": [
+            0.6656402601778276,
+            0.8230544898826121
+          ],
+          "actual_rate": 0.745,
+          "predicted_rate": 0.6482493548281784,
+          "sensitivity": 0.8053691275167785,
+          "specificity": 0.5686274509803921,
+          "precision": 0.8450704225352113,
+          "accuracy": 0.745
+        }
+      },
+      "xgboost": {
+        "hungarian": {
+          "auc": 0.8884735046166198,
+          "auc_95": [
+            0.8476651623751819,
+            0.9249424069607556
+          ],
+          "actual_rate": 0.36054421768707484,
+          "predicted_rate": 0.4088232219219208,
+          "sensitivity": 0.7641509433962265,
+          "specificity": 0.8617021276595744,
+          "precision": 0.7570093457943925,
+          "accuracy": 0.826530612244898
+        },
+        "switzerland": {
+          "auc": 0.7728260869565218,
+          "auc_95": [
+            0.5360047003525265,
+            0.9586937946491104
+          ],
+          "actual_rate": 0.9349593495934959,
+          "predicted_rate": 0.6739885807037354,
+          "sensitivity": 0.782608695652174,
+          "specificity": 0.625,
+          "precision": 0.967741935483871,
+          "accuracy": 0.7723577235772358
+        },
+        "va": {
+          "auc": 0.7542439794709831,
+          "auc_95": [
+            0.6722687582515195,
+            0.8313339847348334
+          ],
+          "actual_rate": 0.745,
+          "predicted_rate": 0.6778191924095154,
+          "sensitivity": 0.8322147651006712,
+          "specificity": 0.49019607843137253,
+          "precision": 0.8266666666666667,
+          "accuracy": 0.745
+        }
+      }
+    }
+  },
+  "diabetes": {
+    "patients": 768,
+    "positive_rate": 0.3489583333333333,
+    "chosen": "logreg",
+    "models": {
+      "baseline": {
+        "scores": {
+          "auc": 0.7900814116002794,
+          "brier": 0.17209826849556986,
+          "sensitivity": 0.49093291404612166,
+          "specificity": 0.8795000000000002,
+          "precision": 0.6879563895487417,
+          "accuracy": 0.7438651218062983
+        },
+        "auc_se": 0.021262889454407984
+      },
+      "logreg": {
+        "scores": {
+          "auc": 0.8364295946890288,
+          "brier": 0.15742479836919251,
+          "sensitivity": 0.5505415793151641,
+          "specificity": 0.8835,
+          "precision": 0.7227120432045022,
+          "accuracy": 0.7672735760971054,
+          "screening_sensitivity": 0.8963836477987422,
+          "screening_specificity": 0.5700000000000001,
+          "screening_precision": 0.5291741612943565,
+          "screening_accuracy": 0.6839466089466089
+        },
+        "auc_se": 0.01793954652546091
+      },
+      "svm": {
+        "scores": {
+          "auc": 0.8358995457721873,
+          "brier": 0.1579537328017979,
+          "sensitivity": 0.5570405310971348,
+          "specificity": 0.868,
+          "precision": 0.697725405198582,
+          "accuracy": 0.7594792462439521,
+          "screening_sensitivity": 0.8899196366177499,
+          "screening_specificity": 0.5835,
+          "screening_precision": 0.5347903195915585,
+          "screening_accuracy": 0.6904337492572786
+        },
+        "auc_se": 0.020072007403756812
+      },
+      "forest": {
+        "scores": {
+          "auc": 0.8381609014675051,
+          "brier": 0.15577154693624598,
+          "sensitivity": 0.5819357092942,
+          "specificity": 0.8525,
+          "precision": 0.6813187322191142,
+          "accuracy": 0.7581444699091758,
+          "screening_sensitivity": 0.9039657582110412,
+          "screening_specificity": 0.5765,
+          "screening_precision": 0.5357067235201487,
+          "screening_accuracy": 0.6907754010695186
+        },
+        "auc_se": 0.018425417247148152
+      },
+      "xgboost": {
+        "scores": {
+          "auc": 0.8401834381551362,
+          "brier": 0.15389180481433867,
+          "sensitivity": 0.5830013976240391,
+          "specificity": 0.85,
+          "precision": 0.6774375900642376,
+          "accuracy": 0.75684789067142,
+          "screening_sensitivity": 0.9038609364081062,
+          "screening_specificity": 0.5650000000000002,
+          "screening_precision": 0.5285807765460356,
+          "screening_accuracy": 0.6832972582972582
+        },
+        "auc_se": 0.01708310425563644
+      }
+    },
+    "importance": {
+      "pregnancies": 0.021416946191474488,
+      "glucose": 0.18532613556953179,
+      "blood_pressure": -0.0011881201956673768,
+      "skin_thickness": -0.0007814465408805081,
+      "insulin": -0.0007435010482180338,
+      "bmi": 0.045548742138364774,
+      "pedigree": 0.011348427672955958,
+      "age": 0.003662229210342412
+    }
+  }
+}

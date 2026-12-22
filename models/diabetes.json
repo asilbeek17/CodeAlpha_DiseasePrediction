@@ -1,0 +1,13 @@
+{
+  "model": "logreg",
+  "params": {
+    "model__C": 0.03
+  },
+  "threshold": 0.2399833924140466,
+  "versions": {
+    "python": "3.13",
+    "sklearn": "1.9.1",
+    "xgboost": "3.5.0",
+    "numpy": "2.5.5"
+  }
+}

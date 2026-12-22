@@ -1,0 +1,86 @@
+{% macro number(feature) %}
+<input type="number" step="any" name="{{ feature.name }}" id="{{ feature.name }}" aria-label="{{ feature.label }}"
+       placeholder="{{ '%.3g'|format(low[feature.name]) if high[feature.name] < 1000 else low[feature.name]|int }} – {{ '%.3g'|format(high[feature.name]) if high[feature.name] < 1000 else high[feature.name]|int }}">
+{% endmacro %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ disease.title }} – risk estimate</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>
+    <strong>Disease prediction</strong>
+    <nav>
+      {% for d in diseases %}
+      <a href="{{ url_for('page', key=d.key) }}" {% if d.key == disease.key %}aria-current="page"{% endif %}>{{ d.title }}</a>
+      {% endfor %}
+    </nav>
+  </header>
+  <p class="notice">Student project for learning. It is not a medical device: do not use it to judge your own health.</p>
+
+  <main data-disease="{{ disease.key }}">
+    <form id="form" autocomplete="off">
+      <div class="actions top">
+        <button type="button" id="example">Load a patient from the dataset</button>
+        <button type="reset">Clear</button>
+      </div>
+
+      {% if disease.key == "breast" %}
+      <p class="help">Measured on cell nuclei in a microscope image of a needle biopsy.</p>
+      <table>
+        <thead><tr><th></th><th>Mean</th><th>Std. error</th><th>Worst</th></tr></thead>
+        <tbody>
+          {% for i in range(10) %}
+          <tr>
+            <th scope="row">{{ disease.features[i].label.split(" (")[0] }}</th>
+            {% for j in (0, 10, 20) %}<td>{{ number(disease.features[i + j]) }}</td>{% endfor %}
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+      {% else %}
+      {% for feature in disease.features %}
+      <div class="field">
+        <label for="{{ feature.name }}">{{ feature.label }}{% if feature.unit %} <small>{{ feature.unit }}</small>{% endif %}</label>
+        {% if feature.categorical %}
+        <select name="{{ feature.name }}" id="{{ feature.name }}">
+          <option value="">not known</option>
+          {% for value, text in feature.choices.items() %}<option value="{{ value }}">{{ text }}</option>{% endfor %}
+        </select>
+        {% else %}
+        {{ number(feature) }}
+        {% endif %}
+      </div>
+      {% endfor %}
+      {% endif %}
+
+      <div class="actions">
+        <button class="primary">Estimate risk</button>
+        <span class="help">Leave a field empty if the value is not known.</span>
+      </div>
+    </form>
+
+    <section id="result" aria-live="polite">
+      <p id="message">Fill in what you know, or load a patient from the dataset.</p>
+      <div id="answer" hidden>
+        <p id="probability"></p>
+        <p>estimated probability of {{ disease.positive }}</p>
+        <div id="scale"><div id="fill"></div><div id="mark"></div></div>
+        <p id="verdict"></p>
+        <p id="diagnosis" hidden></p>
+        <h2>What moved the estimate</h2>
+        <p class="help">Compared with a typical patient in the dataset, in percentage points. This shows how the model works, not what causes the disease.</p>
+        <ul id="effects"></ul>
+        <p id="no-effects" hidden>No single value changes this estimate noticeably, the others all point the same way.</p>
+        <ul id="warnings"></ul>
+        <p class="help">Model: {{ model_name }}</p>
+      </div>
+    </section>
+  </main>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
